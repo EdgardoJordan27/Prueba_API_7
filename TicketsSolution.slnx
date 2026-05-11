@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Tickets.Application/Tickets.Application.csproj" Id="1c4899a9-be6a-47c7-94dd-2db634f74f6e" />
+  <Project Path="Tickets.Domain/Tickets.Domain.csproj" Id="0e279eef-bb45-448a-b86e-bf0498270258" />
+  <Project Path="Tickets.Infrastructure/Tickets.Infrastructure.csproj" Id="a59064c4-55af-49f8-9413-ae092bc7b98c" />
+  <Project Path="Tickets/Tickets.csproj" />
+</Solution>
